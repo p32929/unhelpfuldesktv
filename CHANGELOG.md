@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- The first joke video, "Never delete a photo from the wrong group" (2026-12-28), with links on YouTube, Instagram, Facebook, TikTok, Pinterest, Threads, Tumblr and LinkedIn.
 - 2 new videos of 2026-12-01, with links on YouTube, Instagram, Facebook, TikTok, Pinterest, Threads, Tumblr and LinkedIn.
 - Links to the new public Telegram channel and to the Discord server.
 - A "Message us on WhatsApp" button near the top, for sponsors and questions.
