@@ -15,7 +15,8 @@ Instead of one link that only goes to one app, this page shows the Cacheline vid
 3. **Every place to watch each one:** tap a video to see its links, for example YouTube, TikTok, Instagram, Facebook, Threads, Pinterest or Tumblr.
 4. **Direct links to one video:** `?v=<slug>` opens that story straight away, handy for sharing.
 5. **Follow links** to all Cacheline profiles, plus the WhatsApp channel, the Telegram channel and the Discord server, in one place.
-6. **Light and dark mode.**
+6. **A "Message us on WhatsApp" button** for sponsors and questions.
+7. **Light and dark mode.**
 
 The videos up to December 1, 2026 are older true stories: their facts come from the sources in each video's description. The new videos are jokes with bad advice. The date is `LAST_FACT_VIDEO` in `index.html`.
 

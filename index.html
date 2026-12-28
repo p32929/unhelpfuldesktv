@@ -62,7 +62,7 @@
 </head>
 <body class="min-h-[100dvh] bg-paper-100 font-sans text-paper-950 antialiased dark:bg-paper-950 dark:text-paper-50">
   <!-- Phones: one column (profile, follow, newest, all stories, get-first, footer).
-       Wide screens (xl+): left column = who we are + where to follow (sticky; about 1130px tall, so on lower screens it scrolls to its end first), right column = the stories. -->
+       Wide screens (xl+): left column = who we are + where to follow (sticky; about 1245px tall, so on lower screens it scrolls to its end first), right column = the stories. -->
   <main class="mx-auto w-full max-w-[1360px] pb-16 sm:px-6 sm:pt-6 lg:px-10">
     <h1 class="overflow-hidden bg-[#EA542A] sm:rounded-3xl">
       <picture>
@@ -72,7 +72,7 @@
     </h1>
     <div class="flex flex-col gap-10 px-4 sm:px-2 xl:grid xl:grid-cols-[360px_minmax(0,1fr)] xl:items-start xl:gap-14">
 
-      <aside class="contents xl:sticky xl:top-[min(2.5rem,calc(100vh_-_1150px))] xl:flex xl:flex-col xl:gap-10">
+      <aside class="contents xl:sticky xl:top-[min(2.5rem,calc(100vh_-_1265px))] xl:flex xl:flex-col xl:gap-10">
         <header class="order-1">
           <img id="avatar" alt="" width="112" height="112" class="relative -mt-6 h-24 w-24 rounded-full object-cover ring-4 ring-paper-100 dark:ring-paper-950 md:-mt-14 md:h-28 md:w-28" />
           <p id="tagline" class="mt-4 max-w-[30ch] font-display text-2xl font-bold leading-tight"></p>
@@ -84,7 +84,11 @@
             <button id="watchNewest" type="button" class="tap inline-flex items-center gap-2 rounded-full border border-paper-300 bg-paper-50 px-5 py-3 text-[15px] font-semibold hover:bg-white disabled:opacity-50 dark:border-paper-700 dark:bg-paper-900 dark:hover:bg-paper-800" disabled>
               <i class="ph-fill ph-play text-base" aria-hidden="true"></i> Watch the latest
             </button>
+            <a id="message" target="_blank" rel="noopener" class="tap inline-flex items-center gap-2 rounded-full border border-paper-300 bg-paper-50 px-5 py-3 text-[15px] font-semibold hover:bg-white dark:border-paper-700 dark:bg-paper-900 dark:hover:bg-paper-800">
+              <i class="ph-fill ph-whatsapp-logo text-xl text-[#128C4A] dark:text-[#25D366]" aria-hidden="true"></i> Message us on WhatsApp
+            </a>
           </div>
+          <p class="mt-3 max-w-[40ch] text-sm text-paper-600 dark:text-paper-400">Sponsors and questions: WhatsApp is the best way to reach us.</p>
         </header>
 
         <section class="reveal order-2 [--i:1]" aria-labelledby="follow-h">
@@ -158,6 +162,7 @@
   const PROFILE = {
     avatar: "brand/avatar-256.webp",
     tagline: "Funny videos with very bad tech advice.",
+    message: "https://wa.me/8801796306262", // the chat with us. The WhatsApp CHANNEL is in accounts below.
     coffee: "https://buymeacoffee.com/p32929",
     source: "https://github.com/p32929/cacheline",
     // group "follow" = the app grid, "first" = channels that send new stories. color = the circle behind the icon.
@@ -172,7 +177,7 @@
       { id: "linkedin",  group: "follow", name: "LinkedIn",  handle: "CacheLine",           url: "https://www.linkedin.com/in/cache-line-25569843a/", ph: "ph-linkedin-logo", color: "#0A66C2" },
       { id: "medium",    group: "follow", name: "Medium",    handle: "@cachelinecacheline", url: "https://medium.com/@cachelinecacheline",  ph: "ph-medium-logo",   color: "#000000" },
       { id: "devto",     group: "follow", name: "Dev.to",    handle: "cacheline",           url: "https://dev.to/cacheline",                icon: "devdotto",  color: "#000000" },
-      { id: "whatsapp",  group: "first",  name: "WhatsApp",  handle: "Join the channel",    url: "https://whatsapp.com/channel/0029Vb9P4CWCxoB2fyj6Vg1Y", icon: "whatsapp", color: "#25D366" },
+      { id: "whatsapp",  group: "first",  name: "WhatsApp channel", handle: "Join the channel",    url: "https://whatsapp.com/channel/0029Vb9P4CWCxoB2fyj6Vg1Y", icon: "whatsapp", color: "#25D366" },
       { id: "telegram",  group: "first",  name: "Telegram",  handle: "Join the channel",    url: "https://t.me/cacheline2026",              icon: "telegram",  color: "#26A5E4" },
       { id: "discord",   group: "first",  name: "Discord",   handle: "Join the server",     url: "https://discord.gg/xPVwhUertj",           icon: "discord",   color: "#5865F2" },
     ],
@@ -196,6 +201,7 @@
 
   $("avatar").src = PROFILE.avatar;
   $("tagline").textContent = PROFILE.tagline;
+  $("message").href = PROFILE.message;
   $("coffee").href = PROFILE.coffee;
   $("source").href = PROFILE.source;
   $("subscribe").href = byId.youtube.url;
