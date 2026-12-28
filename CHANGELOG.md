@@ -29,6 +29,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The X links, because that account is suspended.
 - The old private Telegram invite.
 - 9 dead links on older videos: 6 deleted Tumblr posts and 3 private YouTube videos. The videos stay on the page with their other links.
+- 20 dead Pinterest links on older videos. The videos stay on the page with their other links.
+- The Cobalt downloader video of 2026-11-13: its posts are deleted on every app.
 
 ## 2026-11
 
