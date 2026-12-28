@@ -10,11 +10,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - 2 new videos of 2026-12-01, with links on YouTube, Instagram, Facebook, TikTok, Pinterest, Threads, Tumblr and LinkedIn.
 - Links to the new public Telegram channel and to the Discord server.
+- A "Message us on WhatsApp" button near the top, for sponsors and questions.
 - App icons and a preview card (1200 x 630) for shared links.
 
 ### Changed
 
 - New look and new words: "Very bad advice for your tech", with a red brick wall, a new avatar and a header picture.
+- The WhatsApp channel link is now named "WhatsApp channel", so it is not mixed up with the new button.
 - The older videos are marked as true stories. The note about facts and sources is only about them.
 - Video pictures load only when you scroll to them, so the page opens faster.
 
