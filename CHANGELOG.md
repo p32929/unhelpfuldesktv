@@ -1,6 +1,6 @@
 # Changelog
 
-What changed on the CacheLine link-in-bio page, newest first. The page has no version numbers or releases, so changes are grouped by month.
+What changed on the Cacheline link-in-bio page, newest first. The page has no version numbers or releases, so changes are grouped by month.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
@@ -9,6 +9,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - 2 new videos of 2026-12-01, with links on YouTube, Instagram, Facebook, TikTok, Pinterest, Threads, Tumblr and LinkedIn.
+- Links to the new public Telegram channel and to the Discord server.
+- App icons and a preview card (1200 x 630) for shared links.
+
+### Changed
+
+- New look and new words: "Very bad advice for your tech", with a red brick wall, a new avatar and a header picture.
+- The older videos are marked as true stories. The note about facts and sources is only about them.
+- Video pictures load only when you scroll to them, so the page opens faster.
+
+### Fixed
+
+- The LinkedIn link and the Medium icon.
+
+### Removed
+
+- The X links, because that account is suspended.
+- The old private Telegram invite.
 
 ## 2026-11
 

@@ -1,19 +1,23 @@
-# CacheLine
+# Cacheline
 
-The link-in-bio page for **CacheLine**, a channel of short, funny tech stories with real facts. It lives at **https://p32929.github.io/cacheline/**.
+<img src="brand/header-wide.webp" alt="Cacheline: very bad advice for your tech" width="100%">
 
-Instead of one link that only goes to one app, this page shows every CacheLine video with its thumbnail, and for each one, every place you can watch it. People land here from any social profile and pick the app they already use.
+The link-in-bio page for **Cacheline**, a channel of funny videos with very bad advice for your tech. Please do not follow it. It lives at **https://p32929.github.io/cacheline/**.
 
-<img src="brand/cacheline-logo-512.png" alt="CacheLine logo" width="160">
+Instead of one link that only goes to one app, this page shows the Cacheline videos, each with its thumbnail and every place you can watch it. People land here from any social profile and pick the app they already use.
+
+<img src="brand/cacheline-logo-512.png" alt="Cacheline logo: a smiling man with orange glasses in a red no-entry sign" width="160">
 
 ## What is on the page
 
-1. **The newest story up top,** with its date and a "Watch it on" list.
+1. **The latest video up top,** with its date and a "Watch it on" list.
 2. **Every video,** newest first, with its thumbnail, title and how many apps it is on.
-3. **Every place to watch each one:** tap a video to see its links, for example YouTube, TikTok, Instagram, Facebook, X, Threads, Pinterest or Tumblr.
+3. **Every place to watch each one:** tap a video to see its links, for example YouTube, TikTok, Instagram, Facebook, Threads, Pinterest or Tumblr.
 4. **Direct links to one video:** `?v=<slug>` opens that story straight away, handy for sharing.
-5. **Follow links** to all CacheLine profiles, including the WhatsApp channel, in one place.
+5. **Follow links** to all Cacheline profiles, plus the WhatsApp channel, the Telegram channel and the Discord server, in one place.
 6. **Light and dark mode.**
+
+The videos up to December 1, 2026 are older true stories: their facts come from the sources in each video's description. The new videos are jokes with bad advice. The date is `LAST_FACT_VIDEO` in `index.html`.
 
 ## How it works
 
@@ -21,7 +25,8 @@ It is one static page with no build step and no server.
 
 1. `index.html` is the whole page.
 2. `videos.json` holds the list of videos, with the date, title, thumbnail and the links to each post.
-3. `thumbs/` has the video thumbnails, and `brand/` has the logo.
+3. `thumbs/` has the video thumbnails, and `brand/` has the logo, the header pictures, the app icons, the letters and the preview card.
+4. A new preview card needs a new file name (now `brand/preview-2026-12-28.jpg`), or apps keep showing the old one.
 
 To add a video, add an entry to `videos.json` and its thumbnail to `thumbs/`, then push. GitHub Pages publishes the change.
 
