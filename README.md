@@ -14,7 +14,7 @@ Instead of one link that only goes to one app, this page shows the Unhelpful Des
 2. **Every video,** newest first, with its thumbnail, title and how many apps it is on.
 3. **Every place to watch each one:** tap a video to see its links, for example YouTube, TikTok, Instagram, Facebook, Threads, Pinterest or Tumblr.
 4. **Direct links to one video:** `?v=<slug>` opens that story straight away, handy for sharing.
-5. **Follow links** to all Unhelpful Desk profiles, plus the WhatsApp channel, the Telegram channel and the Discord server, in one place.
+5. **Follow links** to all Unhelpful Desk profiles, plus the Telegram channel and the Discord server, in one place.
 6. **A "Message us on WhatsApp" button** for sponsors and questions.
 7. **Light and dark mode.**
 
