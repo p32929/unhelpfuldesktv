@@ -1,6 +1,6 @@
 # Changelog
 
-What changed on the Cacheline link-in-bio page, newest first. The page has no version numbers or releases, so changes are grouped by month.
+What changed on the Unhelpful Desk link-in-bio page, newest first. The page has no version numbers or releases, so changes are grouped by month.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
@@ -16,6 +16,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The channel has a new name: Unhelpful Desk (before: Cacheline). New texts, header pictures and preview card, and the page moved to https://p32929.github.io/unhelpfuldesktv/. The old address sends you there.
+- The account links and video links use the new username, unhelpfuldesktv. This also repairs 58 Tumblr links that stopped working with the rename.
 - New look and new words: "Very bad advice for your tech", with a red brick wall, a new avatar and a header picture.
 - The WhatsApp channel link is now named "WhatsApp channel", so it is not mixed up with the new button.
 - The older videos are marked as true stories. The note about facts and sources is only about them.
