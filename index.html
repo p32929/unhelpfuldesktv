@@ -174,7 +174,6 @@
       { id: "threads",   group: "follow", name: "Threads",   handle: "@unhelpfuldesktv",      url: "https://www.threads.com/@unhelpfuldesktv",  icon: "threads",   color: "#000000" },
       { id: "pinterest", group: "follow", name: "Pinterest", handle: "unhelpfuldesktv",  url: "https://www.pinterest.com/unhelpfuldesktv/", icon: "pinterest", color: "#BD081C" },
       { id: "tumblr",    group: "follow", name: "Tumblr",    handle: "unhelpfuldesktv",           url: "https://www.tumblr.com/unhelpfuldesktv",        icon: "tumblr",    color: "#36465D" },
-      { id: "linkedin",  group: "follow", name: "LinkedIn",  handle: "Unhelpful Desk",           url: "https://www.linkedin.com/in/unhelpfuldesktv/", ph: "ph-linkedin-logo", color: "#0A66C2" },
       { id: "medium",    group: "follow", name: "Medium",    handle: "@unhelpfuldesktv", url: "https://medium.com/@unhelpfuldesktv",  ph: "ph-medium-logo",   color: "#000000" },
       { id: "devto",     group: "follow", name: "Dev.to",    handle: "unhelpfuldesktv",           url: "https://dev.to/unhelpfuldesktv",                icon: "devdotto",  color: "#000000" },
       { id: "whatsapp",  group: "first",  name: "WhatsApp channel", handle: "Join the channel",    url: "https://whatsapp.com/channel/0029Vb9P4CWCxoB2fyj6Vg1Y", icon: "whatsapp", color: "#25D366" },
@@ -223,7 +222,7 @@
     </a>`).join("");
 
   // Platform rows for one story, in this order. YouTube is the main one, so it gets the tape colour.
-  const order = ["youtube", "tiktok", "instagram", "facebook", "threads", "pinterest", "tumblr", "linkedin", "medium", "devto"];
+  const order = ["youtube", "tiktok", "instagram", "facebook", "threads", "pinterest", "tumblr", "medium", "devto"];
   const platforms = links => order.filter(k => links[k] && byId[k]);
   const linkRows = links => platforms(links).map(k => `
     <a href="${esc(links[k])}" target="_blank" rel="noopener"

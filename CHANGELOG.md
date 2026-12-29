@@ -29,6 +29,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+- LinkedIn: the profile link and the links of 26 videos. The channel does not post there any more. The videos stay on the page with their other links.
 - The X links, because that account is suspended.
 - The old private Telegram invite.
 - 9 dead links on older videos: 6 deleted Tumblr posts and 3 private YouTube videos. The videos stay on the page with their other links.
