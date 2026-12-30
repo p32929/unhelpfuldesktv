@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- The joke video "Liked your ex's old photo? Now like all 300" (2026-12-30), with links on YouTube, Instagram, Facebook and TikTok.
 - The first joke video, "Never delete a photo from the wrong group" (2026-12-28), with links on YouTube, Instagram, Facebook, TikTok, Pinterest, Threads, Tumblr and LinkedIn.
 - 2 new videos of 2026-12-01, with links on YouTube, Instagram, Facebook, TikTok, Pinterest, Threads, Tumblr and LinkedIn.
 - Links to the new public Telegram channel and to the Discord server.
